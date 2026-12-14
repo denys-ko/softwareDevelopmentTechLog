@@ -4,3 +4,10 @@ First Name:  Artem
 Last Name:   Opanasenko
 YouTubeLink: https://www.youtube.com/watch?v=luX22k64v94
 // ================================================
+
+// ================================================
+Number:	     6
+First Name:  Andrii
+Last Name:   Istratii
+TouTubeLink: https://www.youtube.com/watch?v=eVTXPUF4Oz4 
+// ================================================
